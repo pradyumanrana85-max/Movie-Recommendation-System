@@ -2,6 +2,16 @@ import streamlit as st
 import pickle
 import requests
 import time
+import os
+import gdown
+
+FILE_ID = "11jPw1HV7PysCcOUbsmUdo4zLgREnbOdY"
+OUTPUT = "models/similarity.pkl"
+
+if not os.path.exists(OUTPUT):
+    st.info("⬇️ Downloading AI model for the first time. Please wait...")
+    url = f"https://drive.google.com/uc?id={FILE_ID}"
+    gdown.download(url, OUTPUT, quiet=False)
 
 API_KEY = "2468a599e5f754e7422aa69b09991fd9"
 

@@ -73,39 +73,30 @@ st.sidebar.markdown("---")
 
 st.sidebar.markdown("""
 ## 📖 About Project
-                    
 
 
-st.sidebar.info(
-    "📧 pradyumanrana85@gmail.com\n\n💻 GitHub:\nhttps://github.com/pradyumanrana85-max"
-)
-This project recommends similar movies using Content Based Machine Learning.
+
+---
 
 ### 👨‍💻 Developer
 Pradyuman Rana
 
-### 🛠 Technologies
+### 🛠️ Technologies
 - Python
 - Pandas
 - Scikit-Learn
 - Streamlit
 - Pickle
 - Requests
-- TMDB API *(Coming Soon)*
-
-### 🚀 Features
-✅ Recommend Similar Movies
-
-✅ Fast Search
-
-✅ Beautiful UI
-
-✅ Machine Learning
-
-✅ Future Poster Support
+- TMDB API
 
 ---
-⭐ Version 1.0
+
+### 📧 Contact
+Email: pradyumanrana85@gmail.com
+
+GitHub:
+https://github.com/pradyumanrana85-max
 """)
 
 st.title("🍿 Movie Recommendation System")

@@ -74,10 +74,6 @@ st.sidebar.markdown("---")
 st.sidebar.markdown("""
 ## 📖 About Project
 
-
-
----
-
 ### 👨‍💻 Developer
 Pradyuman Rana
 

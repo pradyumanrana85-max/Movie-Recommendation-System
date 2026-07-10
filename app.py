@@ -225,9 +225,6 @@ st.markdown("""
 
 Made by <b>Pradyuman Rana</b>
 
-Python • Machine Learning • Streamlit • TMDB API
-
-
 
 </center>
 """, unsafe_allow_html=True)

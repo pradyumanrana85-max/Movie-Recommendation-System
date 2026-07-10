@@ -227,7 +227,7 @@ Made by <b>Pradyuman Rana</b>
 
 Python • Machine Learning • Streamlit • TMDB API
 
-© 2026 All Rights Reserved
+
 
 </center>
 """, unsafe_allow_html=True)

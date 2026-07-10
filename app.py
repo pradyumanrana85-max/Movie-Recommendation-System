@@ -97,9 +97,7 @@ https://github.com/pradyumanrana85-max
 
 st.title("🍿 Movie Recommendation System")
 
-st.write(
-    "Find movies similar to your favourite movie using AI & Machine Learning."
-)
+
 
 st.markdown("### Select your favourite movie and click Recommend 🎥")
 

@@ -79,21 +79,9 @@ streamlit run app.py
 
 ---
 
-## 📸 Screenshots
+## Live Demo
 
-### 🏠 Home Page
-
-(Add screenshot here)
-
-### 🎬 Recommendations
-
-(Add screenshot here)
-
-### 📱 Sidebar
-
-(Add screenshot here)
-
----
+https://movie-recommendation-pradyuman.streamlit.app
 
 ## 🔮 Future Improvements
 
